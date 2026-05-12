@@ -1,4 +1,4 @@
-# 
+# updated Scanner for meme coin sniper bot | honeypot-detection & blockchain-scanning offers the most advanced meme coin sniper bot, with honeypot-detection and blockchain-scanning.
 
 
 
